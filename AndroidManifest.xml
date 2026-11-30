@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.torch.app" android:versionCode="5" android:versionName="1.4">
+<uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/>
+<uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
+<application android:label="Torch" android:icon="@mipmap/ic_l_squircle" android:roundIcon="@mipmap/ic_l_squircle" android:theme="@android:style/Theme.Material.NoActionBar">
+<activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden"/>
+<activity-alias android:name=".Alias0" android:targetActivity=".MainActivity" android:label="Torch" android:icon="@mipmap/ic_l_circle" android:roundIcon="@mipmap/ic_l_circle" android:enabled="false" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+<activity-alias android:name=".Alias1" android:targetActivity=".MainActivity" android:label="Torch" android:icon="@mipmap/ic_l_squircle" android:roundIcon="@mipmap/ic_l_squircle" android:enabled="true" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+<activity-alias android:name=".Alias2" android:targetActivity=".MainActivity" android:label="Torch" android:icon="@mipmap/ic_l_square" android:roundIcon="@mipmap/ic_l_square" android:enabled="false" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+<activity-alias android:name=".Alias3" android:targetActivity=".MainActivity" android:label="Torch" android:icon="@mipmap/ic_l_hexagon" android:roundIcon="@mipmap/ic_l_hexagon" android:enabled="false" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+<activity-alias android:name=".Alias4" android:targetActivity=".MainActivity" android:label="Torch" android:icon="@mipmap/ic_l_flower" android:roundIcon="@mipmap/ic_l_flower" android:enabled="false" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+<activity-alias android:name=".Alias5" android:targetActivity=".MainActivity" android:label="Torch" android:icon="@mipmap/ic_l_diamond" android:roundIcon="@mipmap/ic_l_diamond" android:enabled="false" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>
+<receiver android:name=".TorchWidget" android:label="Torch" android:exported="true">
+<intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+<meta-data android:name="android.appwidget.provider" android:resource="@xml/torch_widget_info"/>
+</receiver>
+</application>
+</manifest>
