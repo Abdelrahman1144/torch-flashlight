@@ -44,7 +44,6 @@ for i,n in enumerate(names):
         g=S*0.48*0.42; import math as m
         # power glyph
         cx=cy=S/2
-        dr.arc([cx-g,cy-g,cx+g,cy+g],-60+90-90,240+30+30,fill=gc,width=int(g*0.2)) if False else None
         dr.arc([cx-g,cy-g,cx+g,cy+g],-30,-60+360,fill=gc,width=int(g*0.2))
         dr.line([cx,cy-g*1.05,cx,cy-g*.05],fill=gc,width=int(g*.2))
         W.paste(im.resize((210,210),Image.LANCZOS),(10+i*230,10+row*230),im.resize((210,210),Image.LANCZOS))
@@ -54,7 +53,7 @@ W.save("preview.png")
 # manifest aliases
 al="".join(f'<activity-alias android:name=".Alias{i}" android:targetActivity=".MainActivity" android:label="Torch" android:icon="@mipmap/ic_l_{n}" android:roundIcon="@mipmap/ic_l_{n}" android:enabled="{"true" if i==1 else "false"}" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity-alias>\n' for i,n in enumerate(names))
 open("AndroidManifest.xml","w").write(f'''<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.torch.app" android:versionCode="5" android:versionName="1.4">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.torch.app" android:versionCode="7" android:versionName="1.6">
 <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="34"/>
 <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
 <application android:label="Torch" android:icon="@mipmap/ic_l_squircle" android:roundIcon="@mipmap/ic_l_squircle" android:theme="@android:style/Theme.Material.NoActionBar">

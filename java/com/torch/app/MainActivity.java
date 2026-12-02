@@ -65,7 +65,6 @@ public class MainActivity extends Activity {
   }
   @Override protected void onCreate(Bundle b) {
     super.onCreate(b);
-    getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
     cm = (CameraManager) getSystemService(CAMERA_SERVICE);
     ScrollView sv = new ScrollView(this); sv.setFillViewport(true);
     root = new LinearLayout(this); root.setOrientation(LinearLayout.VERTICAL); root.setGravity(Gravity.CENTER_HORIZONTAL);

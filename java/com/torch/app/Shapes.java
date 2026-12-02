@@ -1,7 +1,7 @@
 package com.torch.app;
 import android.graphics.*;
 public class Shapes {
-  public static final String[] NAMES = {"Circle","Squircle","Square","Hexagon","Flower","Diamond"};
+  public static final String[] NAMES = {"Circle","Squircle","Square","Hexagon","Flower","Rounded diamond"};
   static float[] unit(int s, double t) {
     double c = Math.cos(t), sn = Math.sin(t);
     switch (s) {
@@ -14,7 +14,7 @@ public class Shapes {
         return new float[]{(float)(r*c),(float)(r*sn)};
       }
       case 4: { double r = (1+0.11*Math.cos(8*t))/1.11; return new float[]{(float)(r*c),(float)(r*sn)}; }
-      default: return se(Math.cos(t-Math.PI/4+Math.PI/4), Math.sin(t), 1.25);
+      default: return se(c, sn, 1.25); // rounded diamond (superellipse, n=1.25)
     }
   }
   static float[] se(double c, double s, double n) {
@@ -26,7 +26,6 @@ public class Shapes {
     int N = 180;
     for (int i = 0; i < N; i++) {
       double t = 2*Math.PI*i/N;
-      if (s == 3) t += Math.PI/6 * 0; 
       float[] u = unit(s, t);
       float x = cx + r*u[0], y = cy + r*u[1];
       if (i == 0) p.moveTo(x,y); else p.lineTo(x,y);
