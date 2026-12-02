@@ -20,7 +20,7 @@ A small Android flashlight app with a resizable home-screen widget.
 | 🧩 | Home-screen widget you can make bigger or smaller | ويدجت للشاشة الرئيسية يمكن تكبيره وتصغيره |
 | 🔷 | 6 button and widget shapes: circle, rounded square, square, hexagon, flower, rounded diamond | 6 أشكال للزر والويدجت: دائرة، مربع مدور، مربع، سداسي، زهرة، معين مدوّر |
 | 🎨 | 6 app icon shapes | 6 أشكال لأيقونة التطبيق |
-| 🔋 | The app no longer keeps the screen on while open (since v1.5) | التطبيق لم يعد يُبقي الشاشة مضاءة أثناء فتحه (من الإصدار 1.5) |
+| 🔋 | The app no longer keeps the screen on while open (since v1.6) | التطبيق لم يعد يُبقي الشاشة مضاءة أثناء فتحه (من الإصدار 1.6) |
 | 📴 | No internet and no external libraries | بدون إنترنت وبدون أي مكتبات خارجية |
 
 ## 📊 Overview / نظرة عامة
@@ -37,6 +37,11 @@ A small Android flashlight app with a resizable home-screen widget.
 
 - Package `com.torch.app`. Version 1.6 works from Android 6 (API 23). / الحزمة `com.torch.app`. الإصدار 1.6 يعمل من أندرويد 6 (API 23).
 - `gen.py` generates the icons and the manifest. Code is in `java/`, resources in `res/`. / ملف `gen.py` يولّد الأيقونات والـ manifest. الأكواد في `java` والموارد في `res`.
+- Release checksums (v1.6, `Torch-v1.6.apk`) / بصمات الإصدار:
+  - SHA-256: `b85d9b568de0d63e5f9ca3cec1c706f3fef6a1e66d2da354793e715837927e02`
+  - Signing certificate SHA-256 / بصمة شهادة التوقيع: `63:9B:CC:0F:EA:1E:CF:6C:03:85:54:5C:C6:C4:FE:56:B8:93:9A:99:BB:24:D4:15:F8:57:5A:4A:A8:59:8D:0C`
+  - Check with `sha256sum Torch-v1.6.apk` and `apksigner verify --print-certs Torch-v1.6.apk`. / للتحقق: الأمرين أعلاه.
+- Changes are listed in [CHANGELOG.md](CHANGELOG.md). License: [MIT](LICENSE). / التغييرات في CHANGELOG.md والترخيص MIT.
 - The signing key is not published. Anyone who builds the app signs it with their own key, so it will not update over the official build. / مفتاح التوقيع غير منشور. من يبني التطبيق بنفسه يوقّعه بمفتاحه، ولن يتحدّث فوق النسخة الرسمية.
 
 👨‍💻 Developer / المطوّر: عبدالرحمن
