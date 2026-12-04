@@ -1,6 +1,16 @@
+/*
+ * Copyright (c) 2026 Abdelrahman A. Saeed. All rights reserved.
+ * Ownership marker: ABDO-OWN-torch-flashlight-2026
+ * Copying, modification or redistribution without the owner's personal
+ * permission, marked with the ownership marker above, is not permitted.
+ */
 package com.torch.app;
 import android.graphics.*;
 public class Shapes {
+
+    /** Ownership marker: ABDO-OWN-torch-flashlight-2026 */
+    public static final String OWNER_MARK = "ABDO-OWN-torch-flashlight-2026";
+
   public static final String[] NAMES = {"Circle","Squircle","Square","Hexagon","Flower","Rounded diamond"};
   static float[] unit(int s, double t) {
     double c = Math.cos(t), sn = Math.sin(t);

@@ -1,7 +1,17 @@
+/*
+ * Copyright (c) 2026 Abdelrahman A. Saeed. All rights reserved.
+ * Ownership marker: ABDO-OWN-torch-flashlight-2026
+ * Copying, modification or redistribution without the owner's personal
+ * permission, marked with the ownership marker above, is not permitted.
+ */
 package com.torch.app;
 import android.content.*;
 import android.hardware.camera2.*;
 public class Torch {
+
+    /** Ownership marker: ABDO-OWN-torch-flashlight-2026 */
+    public static final String OWNER_MARK = "ABDO-OWN-torch-flashlight-2026";
+
   public static SharedPreferences prefs(Context c) { return c.getSharedPreferences("torch", 0); }
   public static String camId(Context c) {
     try {

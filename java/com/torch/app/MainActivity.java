@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 Abdelrahman A. Saeed. All rights reserved.
+ * Ownership marker: ABDO-OWN-torch-flashlight-2026
+ * Copying, modification or redistribution without the owner's personal
+ * permission, marked with the ownership marker above, is not permitted.
+ */
 package com.torch.app;
 import android.app.Activity;
 import android.content.*;
@@ -8,6 +14,10 @@ import android.os.*;
 import android.view.*;
 import android.widget.*;
 public class MainActivity extends Activity {
+
+    /** Ownership marker: ABDO-OWN-torch-flashlight-2026 */
+    public static final String OWNER_MARK = "ABDO-OWN-torch-flashlight-2026";
+
   boolean on;
   Btn big; TextView state; LinearLayout root;
   Chip[] shapeChips = new Chip[6], iconChips = new Chip[6];

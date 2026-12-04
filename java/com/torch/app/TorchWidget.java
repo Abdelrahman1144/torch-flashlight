@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 Abdelrahman A. Saeed. All rights reserved.
+ * Ownership marker: ABDO-OWN-torch-flashlight-2026
+ * Copying, modification or redistribution without the owner's personal
+ * permission, marked with the ownership marker above, is not permitted.
+ */
 package com.torch.app;
 import android.app.PendingIntent;
 import android.appwidget.*;
@@ -6,6 +12,10 @@ import android.graphics.*;
 import android.os.Bundle;
 import android.widget.RemoteViews;
 public class TorchWidget extends AppWidgetProvider {
+
+    /** Ownership marker: ABDO-OWN-torch-flashlight-2026 */
+    public static final String OWNER_MARK = "ABDO-OWN-torch-flashlight-2026";
+
   public static final String ACTION = "com.torch.app.TOGGLE";
   static void render(Context c, AppWidgetManager m, int id) {
     SharedPreferences p = Torch.prefs(c);
